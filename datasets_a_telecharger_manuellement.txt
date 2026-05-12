@@ -1,0 +1,211 @@
+# Datasets à télécharger manuellement (taille >= 500 Mo ou accès restreint)
+# Généré le 2026-05-11 18:43
+
+
+## RadioML 2018.01 — score: 75/100
+# Source  : DeepSig
+# Page    : https://www.deepsig.ai/datasets
+# Taille  : ~4200 Mo
+mkdir -p ./output/datasets/RadioML_2018_01
+wget -c -P ./output/datasets/RadioML_2018_01/ 'https://www.deepsig.ai/datasets'
+# Alternative: curl -L 'https://www.deepsig.ai/datasets' -o ./output/datasets/RadioML_2018_01/data
+
+## ADS-B RF Fingerprinting Dataset — score: 70/100
+# Source  : IEEE DataPort
+# Page    : https://ieee-dataport.org/open-access/ads-b-rf-fingerprinting-dataset
+# Taille  : ~0 Mo
+mkdir -p ./output/datasets/ADS-B_RF_Fingerprinting_Dataset
+wget -c -P ./output/datasets/ADS-B_RF_Fingerprinting_Dataset/ 'https://ieee-dataport.org/open-access/ads-b-rf-fingerprinting-dataset'
+# Alternative: curl -L 'https://ieee-dataport.org/open-access/ads-b-rf-fingerprinting-dataset' -o ./output/datasets/ADS-B_RF_Fingerprinting_Dataset/data
+
+## LoRa RF Fingerprinting Dataset (IEEE) — score: 70/100
+# Source  : IEEE DataPort
+# Page    : https://ieee-dataport.org/open-access/lorarffp
+# Taille  : ~0 Mo
+mkdir -p ./output/datasets/LoRa_RF_Fingerprinting_Dataset__IEEE_
+wget -c -P ./output/datasets/LoRa_RF_Fingerprinting_Dataset__IEEE_/ 'https://ieee-dataport.org/open-access/lorarffp'
+# Alternative: curl -L 'https://ieee-dataport.org/open-access/lorarffp' -o ./output/datasets/LoRa_RF_Fingerprinting_Dataset__IEEE_/data
+
+## LoRa Device Fingerprinting Dataset (Danev et al.) — score: 70/100
+# Source  : Semantic Scholar / Zenodo
+# Page    : https://zenodo.org/record/4106373
+# Taille  : ~0 Mo
+mkdir -p ./output/datasets/LoRa_Device_Fingerprinting_Dataset__Danev_et_al__
+wget -c -P ./output/datasets/LoRa_Device_Fingerprinting_Dataset__Danev_et_al__/ 'https://zenodo.org/record/4106373'
+# Alternative: curl -L 'https://zenodo.org/record/4106373' -o ./output/datasets/LoRa_Device_Fingerprinting_Dataset__Danev_et_al__/data
+
+## ORACLE WiFi RF Fingerprinting (Oxford) — score: 68/100
+# Source  : Semantic Scholar / GitHub
+# Page    : https://ora.ox.ac.uk/objects/uuid:5e5df20c-c498-4fc8-b947-45ae3acff60b
+# Taille  : ~0 Mo
+mkdir -p ./output/datasets/ORACLE_WiFi_RF_Fingerprinting__Oxford_
+wget -c -P ./output/datasets/ORACLE_WiFi_RF_Fingerprinting__Oxford_/ 'https://github.com/Stanford-Mobisocial-IoT-Lab/ARES'
+# Alternative: curl -L 'https://github.com/Stanford-Mobisocial-IoT-Lab/ARES' -o ./output/datasets/ORACLE_WiFi_RF_Fingerprinting__Oxford_/data
+
+## RadioML 2016.10A — score: 55/100
+# Source  : DeepSig
+# Page    : https://www.deepsig.ai/datasets
+# Taille  : ~60 Mo
+mkdir -p ./output/datasets/RadioML_2016_10A
+wget -c -P ./output/datasets/RadioML_2016_10A/ 'https://www.deepsig.ai/datasets'
+# Alternative: curl -L 'https://www.deepsig.ai/datasets' -o ./output/datasets/RadioML_2016_10A/data
+
+## RUFF --  Rotating UWB For Fingerprint — score: 55/100
+# Source  : Zenodo
+# Page    : https://zenodo.org/record/11083153
+# Taille  : ~3657.4 Mo
+mkdir -p ./output/datasets/RUFF_--__Rotating_UWB_For_Fingerprint
+wget -c -P ./output/datasets/RUFF_--__Rotating_UWB_For_Fingerprint/ 'https://zenodo.org/api/records/11083153/files/UWB_mesures2meters.npy_format.zip/content'
+# Alternative: curl -L 'https://zenodo.org/api/records/11083153/files/UWB_mesures2meters.npy_format.zip/content' -o ./output/datasets/RUFF_--__Rotating_UWB_For_Fingerprint/data
+
+## Dataset for "SatIQ: Extensible and Stable Satellite Authentication using Hardware Fingerprinting" — score: 55/100
+# Source  : Harvard Dataverse
+# Page    : https://doi.org/10.7910/DVN/P5FUAW
+# Taille  : ~0 Mo
+mkdir -p ./output/datasets/Dataset_for__SatIQ__Extensible_and_Stable_Satellit
+wget -c -P ./output/datasets/Dataset_for__SatIQ__Extensible_and_Stable_Satellit/ 'https://doi.org/10.7910/DVN/P5FUAW'
+# Alternative: curl -L 'https://doi.org/10.7910/DVN/P5FUAW' -o ./output/datasets/Dataset_for__SatIQ__Extensible_and_Stable_Satellit/data
+
+## OpenSky ADS-B Historical Data (Impala) — score: 55/100
+# Source  : OpenSky Network
+# Page    : https://opensky-network.org/datasets
+# Taille  : ~999999 Mo
+mkdir -p ./output/datasets/OpenSky_ADS-B_Historical_Data__Impala_
+wget -c -P ./output/datasets/OpenSky_ADS-B_Historical_Data__Impala_/ 'https://opensky-network.org/data/impala'
+# Alternative: curl -L 'https://opensky-network.org/data/impala' -o ./output/datasets/OpenSky_ADS-B_Historical_Data__Impala_/data
+
+## INRIA I/Q Signal Dataset for RF Fingerprinting and Physical Layer Authentication — score: 50/100
+# Source  : Zenodo
+# Page    : https://zenodo.org/record/18268648
+# Taille  : ~677.8 Mo
+mkdir -p ./output/datasets/INRIA_I_Q_Signal_Dataset_for_RF_Fingerprinting_and
+wget -c -P ./output/datasets/INRIA_I_Q_Signal_Dataset_for_RF_Fingerprinting_and/ 'https://zenodo.org/api/records/18268648/files/PLA_dataset.zip/content'
+# Alternative: curl -L 'https://zenodo.org/api/records/18268648/files/PLA_dataset.zip/content' -o ./output/datasets/INRIA_I_Q_Signal_Dataset_for_RF_Fingerprinting_and/data
+
+## AIS data — score: 50/100
+# Source  : Zenodo
+# Page    : https://zenodo.org/record/8064564
+# Taille  : ~247.3 Mo
+mkdir -p ./output/datasets/AIS_data
+wget -c -P ./output/datasets/AIS_data/ 'https://zenodo.org/api/records/8064564/files/parquets.zip/content'
+# Alternative: curl -L 'https://zenodo.org/api/records/8064564/files/parquets.zip/content' -o ./output/datasets/AIS_data/data
+
+## HawaiiCoast_GT: Curated AIS for Hawaii's coast correlated with ground truth incidents — score: 50/100
+# Source  : Zenodo
+# Page    : https://zenodo.org/record/8253611
+# Taille  : ~2824.8 Mo
+mkdir -p ./output/datasets/HawaiiCoast_GT__Curated_AIS_for_Hawaii_s_coast_cor
+wget -c -P ./output/datasets/HawaiiCoast_GT__Curated_AIS_for_Hawaii_s_coast_cor/ 'https://zenodo.org/api/records/8253611/files/HawaiiCoast_GT.zip/content'
+# Alternative: curl -L 'https://zenodo.org/api/records/8253611/files/HawaiiCoast_GT.zip/content' -o ./output/datasets/HawaiiCoast_GT__Curated_AIS_for_Hawaii_s_coast_cor/data
+
+## AIS nmea sample dataset — score: 50/100
+# Source  : Zenodo
+# Page    : https://zenodo.org/record/7611498
+# Taille  : ~4.0 Mo
+mkdir -p ./output/datasets/AIS_nmea_sample_dataset
+wget -c -P ./output/datasets/AIS_nmea_sample_dataset/ 'https://zenodo.org/api/records/7611498/files/nmea-sample.txt/content'
+# Alternative: curl -L 'https://zenodo.org/api/records/7611498/files/nmea-sample.txt/content' -o ./output/datasets/AIS_nmea_sample_dataset/data
+
+## MARTTS: Maritime Radio Text-To-Speech Synthetic Corpus — score: 50/100
+# Source  : Zenodo
+# Page    : https://zenodo.org/record/19205712
+# Taille  : ~967.9 Mo
+mkdir -p ./output/datasets/MARTTS__Maritime_Radio_Text-To-Speech_Synthetic_Co
+wget -c -P ./output/datasets/MARTTS__Maritime_Radio_Text-To-Speech_Synthetic_Co/ 'https://zenodo.org/api/records/19205712/files/noise_metadata.csv/content'
+# Alternative: curl -L 'https://zenodo.org/api/records/19205712/files/noise_metadata.csv/content' -o ./output/datasets/MARTTS__Maritime_Radio_Text-To-Speech_Synthetic_Co/data
+
+## LoRaIQ: Experimental LoRa Dataset with Annotated IQ Samples — score: 50/100
+# Source  : Zenodo
+# Page    : https://zenodo.org/record/17708397
+# Taille  : ~47460.8 Mo
+mkdir -p ./output/datasets/LoRaIQ__Experimental_LoRa_Dataset_with_Annotated_I
+wget -c -P ./output/datasets/LoRaIQ__Experimental_LoRa_Dataset_with_Annotated_I/ 'https://zenodo.org/api/records/17708397/files/load_and_plot_samples.py/content'
+# Alternative: curl -L 'https://zenodo.org/api/records/17708397/files/load_and_plot_samples.py/content' -o ./output/datasets/LoRaIQ__Experimental_LoRa_Dataset_with_Annotated_I/data
+
+## Raw I/Q measurement data and software for GNSS RFF fingerprinting — score: 50/100
+# Source  : Zenodo
+# Page    : https://zenodo.org/record/13846381
+# Taille  : ~6063.5 Mo
+mkdir -p ./output/datasets/Raw_I_Q_measurement_data_and_software_for_GNSS_RFF
+wget -c -P ./output/datasets/Raw_I_Q_measurement_data_and_software_for_GNSS_RFF/ 'https://zenodo.org/api/records/13846381/files/readme.txt/content'
+# Alternative: curl -L 'https://zenodo.org/api/records/13846381/files/readme.txt/content' -o ./output/datasets/Raw_I_Q_measurement_data_and_software_for_GNSS_RFF/data
+
+## IQ samples for various MCS in LTE network — score: 50/100
+# Source  : Zenodo
+# Page    : https://zenodo.org/record/15056862
+# Taille  : ~1480.1 Mo
+mkdir -p ./output/datasets/IQ_samples_for_various_MCS_in_LTE_network
+wget -c -P ./output/datasets/IQ_samples_for_various_MCS_in_LTE_network/ 'https://zenodo.org/api/records/15056862/files/IQsamples_ul_x_6_y_3.mat/content'
+# Alternative: curl -L 'https://zenodo.org/api/records/15056862/files/IQsamples_ul_x_6_y_3.mat/content' -o ./output/datasets/IQ_samples_for_various_MCS_in_LTE_network/data
+
+## FPV Analogue Video IQ Dataset — score: 50/100
+# Source  : Zenodo
+# Page    : https://zenodo.org/record/19870020
+# Taille  : ~25551.8 Mo
+mkdir -p ./output/datasets/FPV_Analogue_Video_IQ_Dataset
+wget -c -P ./output/datasets/FPV_Analogue_Video_IQ_Dataset/ 'https://zenodo.org/api/records/19870020/files/chunk5.zip/content'
+# Alternative: curl -L 'https://zenodo.org/api/records/19870020/files/chunk5.zip/content' -o ./output/datasets/FPV_Analogue_Video_IQ_Dataset/data
+
+## A Dataset of IQ samples in Indoor Jamming Scenarios — score: 50/100
+# Source  : Zenodo
+# Page    : https://zenodo.org/record/7119040
+# Taille  : ~112965.4 Mo
+mkdir -p ./output/datasets/A_Dataset_of_IQ_samples_in_Indoor_Jamming_Scenario
+wget -c -P ./output/datasets/A_Dataset_of_IQ_samples_in_Indoor_Jamming_Scenario/ 'https://zenodo.org/api/records/7119040/files/README.xls/content'
+# Alternative: curl -L 'https://zenodo.org/api/records/7119040/files/README.xls/content' -o ./output/datasets/A_Dataset_of_IQ_samples_in_Indoor_Jamming_Scenario/data
+
+## RF fingerprinting in mmWave 5G communications — score: 45/100
+# Source  : Zenodo
+# Page    : https://zenodo.org/record/18481702
+# Taille  : ~34216.3 Mo
+mkdir -p ./output/datasets/RF_fingerprinting_in_mmWave_5G_communications
+wget -c -P ./output/datasets/RF_fingerprinting_in_mmWave_5G_communications/ 'https://zenodo.org/api/records/18481702/files/bfk06002_long.mat/content'
+# Alternative: curl -L 'https://zenodo.org/api/records/18481702/files/bfk06002_long.mat/content' -o ./output/datasets/RF_fingerprinting_in_mmWave_5G_communications/data
+
+## Database of RF fingerprinting on use case IoT devices — score: 45/100
+# Source  : Zenodo
+# Page    : https://zenodo.org/record/7646236
+# Taille  : ~2.0 Mo
+mkdir -p ./output/datasets/Database_of_RF_fingerprinting_on_use_case_IoT_devi
+wget -c -P ./output/datasets/Database_of_RF_fingerprinting_on_use_case_IoT_devi/ 'https://zenodo.org/api/records/7646236/files/RadioSpin_D62_RF_fingerprinting.h5/content'
+# Alternative: curl -L 'https://zenodo.org/api/records/7646236/files/RadioSpin_D62_RF_fingerprinting.h5/content' -o ./output/datasets/Database_of_RF_fingerprinting_on_use_case_IoT_devi/data
+
+## RADPRINTS — score: 45/100
+# Source  : Zenodo
+# Page    : https://zenodo.org/record/10026887
+# Taille  : ~7.0 Mo
+mkdir -p ./output/datasets/RADPRINTS
+wget -c -P ./output/datasets/RADPRINTS/ 'https://zenodo.org/api/records/10026887/files/fingerprint_detections.csv/content'
+# Alternative: curl -L 'https://zenodo.org/api/records/10026887/files/fingerprint_detections.csv/content' -o ./output/datasets/RADPRINTS/data
+
+## Final dataset of Trajectory Synopses over AIS kinematic messages in Brest area (ver. 0.8) — score: 45/100
+# Source  : Zenodo
+# Page    : https://zenodo.org/record/2563256
+# Taille  : ~1901.3 Mo
+mkdir -p ./output/datasets/Final_dataset_of_Trajectory_Synopses_over_AIS_kine
+wget -c -P ./output/datasets/Final_dataset_of_Trajectory_Synopses_over_AIS_kine/ 'https://zenodo.org/api/records/2563256/files/ais_brest_synopses_v0.8.zip/content'
+# Alternative: curl -L 'https://zenodo.org/api/records/2563256/files/ais_brest_synopses_v0.8.zip/content' -o ./output/datasets/Final_dataset_of_Trajectory_Synopses_over_AIS_kine/data
+
+## Physical-Layer Fingerprinting of LoRa devices using Supervised and Zero-Shot Learning — score: 45/100
+# Source  : Zenodo
+# Page    : https://zenodo.org/record/583965
+# Taille  : ~25302.4 Mo
+mkdir -p ./output/datasets/Physical-Layer_Fingerprinting_of_LoRa_devices_usin
+wget -c -P ./output/datasets/Physical-Layer_Fingerprinting_of_LoRa_devices_usin/ 'https://zenodo.org/api/records/583965/files/lora-exported-datasets.tar/content'
+# Alternative: curl -L 'https://zenodo.org/api/records/583965/files/lora-exported-datasets.tar/content' -o ./output/datasets/Physical-Layer_Fingerprinting_of_LoRa_devices_usin/data
+
+## PUT satellite IQ samples — score: 45/100
+# Source  : Zenodo
+# Page    : https://zenodo.org/record/17225398
+# Taille  : ~5320.2 Mo
+mkdir -p ./output/datasets/PUT_satellite_IQ_samples
+wget -c -P ./output/datasets/PUT_satellite_IQ_samples/ 'https://zenodo.org/api/records/17225398/files/observation_1675_2025-08-26_133348.iq/content'
+# Alternative: curl -L 'https://zenodo.org/api/records/17225398/files/observation_1675_2025-08-26_133348.iq/content' -o ./output/datasets/PUT_satellite_IQ_samples/data
+
+## Dataset for "Sticky Fingers: Resilience of Satellite Fingerprinting against Jamming Attacks" — score: 40/100
+# Source  : Zenodo
+# Page    : https://zenodo.org/record/10678124
+# Taille  : ~45784.2 Mo
+mkdir -p ./output/datasets/Dataset_for__Sticky_Fingers__Resilience_of_Satelli
+wget -c -P ./output/datasets/Dataset_for__Sticky_Fingers__Resilience_of_Satelli/ 'https://zenodo.org/api/records/10678124/files/noise-recorded.raw/content'
+# Alternative: curl -L 'https://zenodo.org/api/records/10678124/files/noise-recorded.raw/content' -o ./output/datasets/Dataset_for__Sticky_Fingers__Resilience_of_Satelli/data

@@ -1,0 +1,12 @@
+# Données volumineuses
+*.pkl
+*.h5.bak
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Logs
+erreurs.log
